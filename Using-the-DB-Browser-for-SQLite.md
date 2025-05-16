@@ -10,7 +10,6 @@ Before making any changes, make sure you are logged out of your test server othe
 ## Setting yourself as an admin
 
 1. Select the "Browse Data" tab
-![{DDBE6160-0342-4C6B-91F3-CFBF1521E0D4}](https://github.com/user-attachments/assets/d39c60aa-adb0-40fa-a284-ffe874880b19)
 2. Find your username, and then find the column labeled "admin"
 3. Change the value from 0 (the default, no admin) to 5 (top level admin)
 ![{CE8D102D-2BD5-4117-9E8F-E676DC3CF3A8}](https://github.com/user-attachments/assets/b440b198-05e2-4717-a987-816bbb0e1dfb)
