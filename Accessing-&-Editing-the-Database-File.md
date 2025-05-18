@@ -1,5 +1,5 @@
 ## Download & Install
-First of all you will need to download and install the DB Browser. You can download it from their site: https://sqlitebrowser.org/dl/
+First of all you will need to download and install the DB Browser. You can download it from their site: https://sqlitebrowser.org/dl/ (assuming you haven't already downloaded and installed it)
 
 ## Open the ZO Database
 1. Now you have installed the application, open it up and select "Open Database", select the database file and open it. You should be greeted with a similar screen to mine below.
